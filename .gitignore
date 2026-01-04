@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML outputs
+anomaly_ml/results/*.png
+
+# ROS 2 build files
+anomaly_ros_ws/build/
+anomaly_ros_ws/install/
+anomaly_ros_ws/log/
+
+# OS
+.DS_Store
